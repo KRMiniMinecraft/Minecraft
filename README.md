@@ -5,17 +5,18 @@
 ## 바로 하기
 
 - 웹 버전: https://krminiminecraft.github.io/Minecraft/
-- Android 앱(1.10.1, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.10.1.apk
+- Android 앱(1.11, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.11.apk
+- 런처(계정 만들기·로그인): https://krminiminecraft.github.io/Minecraft-Launcher/
 
 앱은 켤 때 이 저장소의 `latest.json`과 최신 릴리스를 확인해 새 버전이 있으면 알려 줍니다.
 
 ## 친구와 함께 하기
 
-호스트가 게임 메뉴 › 월드 설정 › 멀티플레이를 온라인으로 바꾸면 초대 코드가 나옵니다. 친구는 타이틀 › 멀티플레이에서 코드를 넣거나 `https://krminiminecraft.github.io/Minecraft/#join=ABC-D23` 형식의 초대 링크를 열면 됩니다. 최대 8명까지 함께할 수 있습니다.
+먼저 런처에서 계정을 만들고 로그인하세요(멀티플레이는 로그인해야 할 수 있어요). 호스트가 게임 메뉴 › 월드 설정 › 멀티플레이를 온라인으로 바꾸면 초대 코드가 나옵니다. 친구는 타이틀 › 멀티플레이에서 코드를 넣거나 `https://krminiminecraft.github.io/Minecraft/#join=ABC-D23` 형식의 초대 링크를 열면 됩니다. 최대 8명까지 함께할 수 있습니다.
 
 ## 원작 음악·소리
 
-Mojang의 음악과 효과음은 저작권 때문에 포함되어 있지 않습니다. 앱의 설정 → 음악 및 소리에서 직접 만든 소리 묶음(.zip)을 불러올 수 있습니다.
+Mojang의 음악과 효과음은 저작권 때문에 포함되어 있지 않습니다. 설정 → 음악 및 소리 → 원작 소리 다운로드에서 Mojang 공식 서버로부터 받을 수 있어요(웹은 로그인 필요).
 
 ## 의견·버그
 
