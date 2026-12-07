@@ -3,6 +3,6 @@
   "versionCode": 15,
   "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.12.apk",
   "size": 88071711,
-  "sha256": "1dc4e70305fd31a5c29c368f9ab672dd438605e272537c7550896361aaf00d84",
+  "sha256": "c3f77965ae1ff8d07cea361521be856d483a3fbb8617ff14d8c608d64c063d77",
   "notes": "친구 기능(접속 상태·초대·채팅), Google 로그인, 리소스 팩(.zip) 적용이 생겼어요. Android 앱 로그인 오류도 고쳤어요."
 }
