@@ -5,7 +5,7 @@
 ## 바로 하기
 
 - 웹 버전: https://krminiminecraft.github.io/Minecraft/
-- Android 앱(1.10, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.10.apk
+- Android 앱(1.10.1, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.10.1.apk
 
 앱은 켤 때 이 저장소의 `latest.json`과 최신 릴리스를 확인해 새 버전이 있으면 알려 줍니다.
 
