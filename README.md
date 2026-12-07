@@ -5,7 +5,7 @@
 ## 바로 하기
 
 - 웹 버전: https://krminiminecraft.github.io/Minecraft/
-- Android 앱(1.11, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.11.apk
+- Android 앱(1.12, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.12.apk
 - 런처(계정 만들기·로그인): https://krminiminecraft.github.io/Minecraft-Launcher/
 
 앱은 켤 때 이 저장소의 `latest.json`과 최신 릴리스를 확인해 새 버전이 있으면 알려 줍니다.
@@ -13,6 +13,14 @@
 ## 친구와 함께 하기
 
 먼저 런처에서 계정을 만들고 로그인하세요(멀티플레이는 로그인해야 할 수 있어요). 호스트가 게임 메뉴 › 월드 설정 › 멀티플레이를 온라인으로 바꾸면 초대 코드가 나옵니다. 친구는 타이틀 › 멀티플레이에서 코드를 넣거나 `https://krminiminecraft.github.io/Minecraft/#join=ABC-D23` 형식의 초대 링크를 열면 됩니다. 최대 8명까지 함께할 수 있습니다.
+
+## 친구
+
+런처나 게임의 친구 화면에서 ID로 친구를 추가하면 서로의 접속 상태가 보이고, 게임에 바로 초대하거나 채팅할 수 있어요.
+
+## 리소스 팩
+
+설정 › 리소스 팩 › 팩 파일 열기(.zip)로 Java Edition 26.3용 리소스 팩을 적용할 수 있어요.
 
 ## 원작 음악·소리
 
