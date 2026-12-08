@@ -1,8 +1,9 @@
 {
-  "version": "1.12",
-  "versionCode": 15,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.12.apk",
-  "size": 88071711,
-  "sha256": "c3f77965ae1ff8d07cea361521be856d483a3fbb8617ff14d8c608d64c063d77",
-  "notes": "친구 기능(접속 상태·초대·채팅), Google 로그인, 리소스 팩(.zip) 적용이 생겼어요. Android 앱 로그인 오류도 고쳤어요."
+  "version": "1.13",
+  "versionCode": 16,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.13.apk",
+  "size": 88075807,
+  "sha256": "1eb70eb1512e84a9eb5ce8670ba6365d9fe7c0b8c99bd18b1020106cb4240687",
+  "notes": "프로필 사진이 생겼어요. 계정 보안을 강화했어요(다계정 제한, 정지). 앱 안에서 런처를 열어 회원가입·계정 설정을 할 수 있어요. 런처 새 디자인, 영어 지원, Windows 앱도 나왔어요.",
+  "notes_en": "Profile pictures. Stronger account security (limits on extra accounts, suspensions). Open the launcher inside the app to sign up or change account settings. A new launcher design, English, and a Windows app."
 }
