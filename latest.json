@@ -1,9 +1,16 @@
 {
-  "version": "1.13",
-  "versionCode": 16,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.13.apk",
-  "size": 88075807,
-  "sha256": "1eb70eb1512e84a9eb5ce8670ba6365d9fe7c0b8c99bd18b1020106cb4240687",
-  "notes": "프로필 사진이 생겼어요. 계정 보안을 강화했어요(다계정 제한, 정지). 앱 안에서 런처를 열어 회원가입·계정 설정을 할 수 있어요. 런처 새 디자인, 영어 지원, Windows 앱도 나왔어요.",
-  "notes_en": "Profile pictures. Stronger account security (limits on extra accounts, suspensions). Open the launcher inside the app to sign up or change account settings. A new launcher design, English, and a Windows app."
+  "version": "1.14",
+  "versionCode": 17,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.14.apk",
+  "size": 88088095,
+  "sha256": "6cdac5e67c973180e547acbd71372450d1746f97da706edb8e4190d6e8fedf56",
+  "notes": "방패·폭죽·철퇴·쇠뇌가 원작처럼 움직이고, 공허에 떨어질 수 있어요. 리소스 팩 화면이 원작과 같아졌어요. 앱은 이제 게임 파일만 받아 바로 업데이트돼요.",
+  "notes_en": "Shields, rockets, the mace and crossbows work like Java, and you can fall into the void. A Java-style resource pack screen. The app now updates the game in place without a new APK.",
+  "game": {
+    "version": "1.14",
+    "native": 2,
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.14/MinecraftMini-1.14-game.zip",
+    "size": 8854439,
+    "sha256": "6bc9389ee090819aa932d435a3d1316b438130e5a58cff37b74dff4282bd47af"
+  }
 }
