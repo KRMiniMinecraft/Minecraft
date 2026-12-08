@@ -1,16 +1,16 @@
 {
-  "version": "1.14",
-  "versionCode": 17,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.14.apk",
-  "size": 88088095,
-  "sha256": "6cdac5e67c973180e547acbd71372450d1746f97da706edb8e4190d6e8fedf56",
-  "notes": "방패·폭죽·철퇴·쇠뇌가 원작처럼 움직이고, 공허에 떨어질 수 있어요. 리소스 팩 화면이 원작과 같아졌어요. 앱은 이제 게임 파일만 받아 바로 업데이트돼요.",
-  "notes_en": "Shields, rockets, the mace and crossbows work like Java, and you can fall into the void. A Java-style resource pack screen. The app now updates the game in place without a new APK.",
+  "version": "1.15",
+  "versionCode": 18,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.15.apk",
+  "size": 88092191,
+  "sha256": "7ab83bd0f1e4da9d95260228739fc56c522267799bb8918fffb5141c081006ed",
+  "notes": "패스키 로그인, 계정 UUID, 플레이어 신고가 생겼어요. 앱에서 Google 로그인은 크롬으로 열리고, 런처는 세로 화면이에요.",
+  "notes_en": "Passkey login, account UUIDs and player reports. In the app, Google login opens in Chrome and the launcher is in portrait.",
   "game": {
-    "version": "1.14",
+    "version": "1.15",
     "native": 2,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.14/MinecraftMini-1.14-game.zip",
-    "size": 8854439,
-    "sha256": "6bc9389ee090819aa932d435a3d1316b438130e5a58cff37b74dff4282bd47af"
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.15/MinecraftMini-1.15-game.zip",
+    "size": 8855850,
+    "sha256": "6b2048b33cedadffacea5b2e64770c27867d33e02687392bfdc9d904f77ac695"
   }
 }
