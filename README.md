@@ -5,7 +5,7 @@
 ## 바로 하기
 
 - 웹 버전: https://krminiminecraft.github.io/Minecraft/
-- Android 앱(1.15, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.15.apk
+- Android 앱(1.16, Android 8 이상): https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.16.apk
 - Windows 앱(Windows 10·11): https://github.com/KRMiniMinecraft/Minecraft-Launcher/releases/latest/download/MinecraftMini-Setup.exe
 - 런처(계정 만들기·로그인): https://krminiminecraft.github.io/Minecraft-Launcher/
 

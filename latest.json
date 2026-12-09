@@ -1,16 +1,16 @@
 {
-  "version": "1.15",
-  "versionCode": 18,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.15.apk",
-  "size": 88092191,
-  "sha256": "7ab83bd0f1e4da9d95260228739fc56c522267799bb8918fffb5141c081006ed",
-  "notes": "패스키 로그인, 계정 UUID, 플레이어 신고가 생겼어요. 앱에서 Google 로그인은 크롬으로 열리고, 런처는 세로 화면이에요.",
-  "notes_en": "Passkey login, account UUIDs and player reports. In the app, Google login opens in Chrome and the launcher is in portrait.",
+  "version": "1.16",
+  "versionCode": 19,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.16.apk",
+  "size": 88309279,
+  "sha256": "1d97a4aacc1f94971e2f57d55ab997b443501d4f8b3f57a8d6d3fef208618f13",
+  "notes": "새 월드가 Java Edition 26.3과 같은 시드·지형·바이옴·구조물 위치로 생성돼요. 얼음 호수 표시, 엔더 드래곤 회복, 무성한 동굴 웅덩이, 런처 업데이트 버튼·세로 화면·모바일 화면을 고쳤어요.",
+  "notes_en": "New worlds generate like Java Edition 26.3 (same seed, terrain, biomes and structure positions). Fixes for frozen lakes, ender dragon healing, lush cave pools, the launcher update button, portrait launcher and phone layout.",
   "game": {
-    "version": "1.15",
+    "version": "1.16",
     "native": 2,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.15/MinecraftMini-1.15-game.zip",
-    "size": 8855850,
-    "sha256": "6b2048b33cedadffacea5b2e64770c27867d33e02687392bfdc9d904f77ac695"
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.16/MinecraftMini-1.16-game.zip",
+    "size": 9077462,
+    "sha256": "bc37ccb1e14004f80a47cde1094e1a34906eefec58e060f25adc01972ed2d69d"
   }
 }
