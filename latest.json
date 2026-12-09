@@ -1,16 +1,16 @@
 {
-  "version": "1.16",
-  "versionCode": 19,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.16.apk",
-  "size": 88309279,
-  "sha256": "1d97a4aacc1f94971e2f57d55ab997b443501d4f8b3f57a8d6d3fef208618f13",
-  "notes": "새 월드가 Java Edition 26.3과 같은 시드·지형·바이옴·구조물 위치로 생성돼요. 얼음 호수 표시, 엔더 드래곤 회복, 무성한 동굴 웅덩이, 런처 업데이트 버튼·세로 화면·모바일 화면을 고쳤어요.",
-  "notes_en": "New worlds generate like Java Edition 26.3 (same seed, terrain, biomes and structure positions). Fixes for frozen lakes, ender dragon healing, lush cave pools, the launcher update button, portrait launcher and phone layout.",
+  "version": "1.17",
+  "versionCode": 20,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.17.apk",
+  "size": 88313375,
+  "sha256": "16288ab96022b64e78f733ea3ce32db6329ea002a4c426f2f79412dd2c9b583c",
+  "notes": "멀티플레이 렉(핑 수 초)을 고쳤어요. 다른 플레이어를 대상으로 하는 명령어(/tp 이름, /give, /msg 등)가 되고, 멀티플레이 화면에서 바로 서버를 열고 코드로 참가할 수 있어요. 같이 하려면 모두 1.17이어야 해요.",
+  "notes_en": "Fixes multiplayer lag (multi-second pings). Commands can target other players (/tp name, /give, /msg…), and you can open a server or join by code right on the Multiplayer screen. Everyone needs 1.17 to play together.",
   "game": {
-    "version": "1.16",
+    "version": "1.17",
     "native": 2,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.16/MinecraftMini-1.16-game.zip",
-    "size": 9077462,
-    "sha256": "bc37ccb1e14004f80a47cde1094e1a34906eefec58e060f25adc01972ed2d69d"
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.17/MinecraftMini-1.17-game.zip",
+    "size": 9078815,
+    "sha256": "3e2b4d4ae2c952f1d80e35e723f99f76d42938a9c5aca1e303921d0a422e8382"
   }
 }
