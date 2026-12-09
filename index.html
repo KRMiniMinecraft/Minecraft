@@ -10,7 +10,7 @@
 <body><div id="l"><div id="lg"><svg viewBox="0 0 400 100" aria-label="Minecraft Mini"><g fill="#fff" font-family="'Arial Black',Arial,sans-serif" font-weight="900" text-anchor="middle"><text x="200" y="66" font-size="70" textLength="380" lengthAdjust="spacingAndGlyphs">MINECRAFT</text><text x="200" y="96" font-size="22" textLength="150" lengthAdjust="spacing">MINI</text></g></svg></div><div id="br"><i></i></div><div id="er"></div></div>
 <noscript><p style="position:fixed;top:40%;width:100%;text-align:center">JavaScript가 필요합니다.</p></noscript>
 <script>
-(async()=>{const P=[["44a536c9628862d48560", 932214241, 8900450]],total=P.reduce((a,p)=>a+p[2],0),bar=document.querySelector('#br i');let done=0;
+(async()=>{const P=[["9f3dd7a9446bceb2bebc", 3138370229, 9123646]],total=P.reduce((a,p)=>a+p[2],0),bar=document.querySelector('#br i');let done=0;
 if(!('DecompressionStream'in window)){document.getElementById('er').textContent='이 브라우저는 지원하지 않습니다. 최신 Chrome, Edge, Safari, Firefox에서 열어 주세요.';return;}
 const un=(buf,seed)=>{const n=buf.byteLength>>2,w=new Uint32Array(buf,0,n);for(let i=0;i<n;i++){let x=(seed^Math.imul(i,0x9E3779B1))>>>0;x^=x>>>16;x=Math.imul(x,0x7feb352d);x^=x>>>15;x=Math.imul(x,0x846ca68b);x^=x>>>16;w[i]^=x;}const t=new Uint8Array(buf,n*4);for(let j=0;j<t.length;j++)t[j]^=(seed>>>(j*8))&255;return buf;};
 try{const bufs=[];for(const[f,seed,size]of P){const r=await fetch('d/'+f+'.bin');if(!r.ok)throw Error('HTTP '+r.status);const rd=r.body.getReader(),chunks=[];let got=0;
