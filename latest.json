@@ -1,16 +1,25 @@
 {
-  "version": "1.22.2",
-  "versionCode": 28,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.2.apk",
-  "size": 88653343,
-  "sha256": "5b4510e395501990849a00c4e336f9359a446b5545f6fbf8e86de521b5218422",
-  "notes": "앱 업데이트예요. 원작 텍스처를 받지 않아도 타이틀 화면에 Minecraft 26.4 원작 파노라마가 나와요. 휴대폰의 비공개 DNS나 광고 차단 앱이 Mojang 주소를 막아도 앱이 직접 주소를 찾아 받아요.",
-  "notes_en": "App update. The original Minecraft 26.4 panorama is on the title screen even without the original textures. Even when your phone's private DNS or ad blocker blocks Mojang's addresses, the app finds them itself.",
+  "version": "1.22.3",
+  "versionCode": 29,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.3.apk",
+  "size": 88661535,
+  "sha256": "9e209e3cd542dcb05aff07705591d67d49897793fa85cc6b776959b547b05612",
+  "notes": "타이틀 화면에 모드 버튼이 생겼어요. 모드마다 켜고 끌 수 있고, 무엇이 적용됐는지 볼 수 있어요. 모드의 태그, 블록·몹 전리품표, 이름 번역도 적용돼요.",
+  "notes_en": "A Mods button is on the title screen. Turn each mod on or off and see what it added. Mods' item tags, block and mob loot tables and name translations now apply too.",
   "game": {
-    "version": "1.22.2",
+    "version": "1.22.3",
     "native": 6,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.2/MinecraftMini-1.22.2-game.zip",
-    "size": 9421409,
-    "sha256": "341bdcb2700f833b719b76474bfbf66f851234b2c525bf7bc5e3a6eb0646299c"
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.3/MinecraftMini-1.22.3-game.zip",
+    "size": 9426047,
+    "sha256": "7ce1c8f1d880c5ca1a33d13abe6f12c2c98655f2db8a8214911bb07a983cd350",
+    "patches": {
+      "1.22.2": {
+        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.3/MinecraftMini-1.22.2-to-1.22.3.patch",
+        "size": 212596,
+        "sha256": "e5daab85ef47282c876df3c0f6188ee77d2ded07ad5ef3ea38c9606dedb20e5b",
+        "base": "f470dc7417d651124a7aab18293967f4f5d19fdc9b373731cb86572a18293e06",
+        "result": "7d17a7c501c012b59b8d7354657cfcfa499d309ac42eedd2cf77ca080c304b78"
+      }
+    }
   }
 }
