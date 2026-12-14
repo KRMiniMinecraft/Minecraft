@@ -1,25 +1,16 @@
 {
-  "version": "1.22.1",
-  "versionCode": 27,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.1.apk",
+  "version": "1.22.2",
+  "versionCode": 28,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.2.apk",
   "size": 88653343,
-  "sha256": "ce436eea712396ade4734fff1eb0567a72297c4e5592383d036ca637dbe5821e",
-  "notes": "앱 업데이트예요. 휴대폰의 비공개 DNS, 광고 차단 앱, VPN이 Mojang 주소를 막아도 앱이 직접 주소를 찾아 원작 텍스처와 소리를 받을 수 있어요. 1.22의 바뀐 부분만 받는 업데이트, 간단해진 멀티플레이 설정, 그룹 채팅, 마켓플레이스, 데이터팩·모드, 리소스 팩 삭제, 새 언어 5개도 들어 있어요.",
-  "notes_en": "App update. Even when your phone's private DNS, ad blocker or VPN blocks Mojang's addresses, the app now finds them itself, so the original textures and sounds download. Also has 1.22's smaller updates, simpler multiplayer settings, group chats, the marketplace, data packs and mods, resource pack deletion and five new languages.",
+  "sha256": "5b4510e395501990849a00c4e336f9359a446b5545f6fbf8e86de521b5218422",
+  "notes": "앱 업데이트예요. 원작 텍스처를 받지 않아도 타이틀 화면에 Minecraft 26.4 원작 파노라마가 나와요. 휴대폰의 비공개 DNS나 광고 차단 앱이 Mojang 주소를 막아도 앱이 직접 주소를 찾아 받아요.",
+  "notes_en": "App update. The original Minecraft 26.4 panorama is on the title screen even without the original textures. Even when your phone's private DNS or ad blocker blocks Mojang's addresses, the app finds them itself.",
   "game": {
-    "version": "1.22",
-    "native": 5,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22/MinecraftMini-1.22-game.zip",
-    "size": 9421369,
-    "sha256": "2bffa3454bc397e82ea252f90976691d404faf79f35912e1cf03bc5fdcd9a107",
-    "patches": {
-      "1.21.1": {
-        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22/MinecraftMini-1.21.1-to-1.22.patch",
-        "size": 781277,
-        "sha256": "62751ee7676e9f586cb59c985c8e57cb4c193d1e33cde47f467117804694c136",
-        "base": "16ebd22d8933d68b7965994fd0abb2e85f689ce6c61011622a247d1fa7ea967d",
-        "result": "4327bd466189cb468f1bc84a6d1958198cde13fe84b766d5cb9603b8d2627b2c"
-      }
-    }
+    "version": "1.22.2",
+    "native": 6,
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.2/MinecraftMini-1.22.2-game.zip",
+    "size": 9421409,
+    "sha256": "341bdcb2700f833b719b76474bfbf66f851234b2c525bf7bc5e3a6eb0646299c"
   }
 }
