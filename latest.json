@@ -1,16 +1,25 @@
 {
-  "version": "1.21.1",
-  "versionCode": 25,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.21.1.apk",
-  "size": 88497695,
-  "sha256": "203a7d375b19039e88d94d0485601764b75c8376168e44ba363d98f6dc8518ee",
-  "notes": "앱 업데이트예요. 이 버전부터 앱이 Mojang 서버에서 원작 26.4 타이틀 파노라마를 받을 수 있어요(원작 텍스처를 받았다면 타이틀 화면에 바로 나와요). 1.21의 붉은 관목 고침과 간단해진 설정도 들어 있어요.",
-  "notes_en": "App update. From this version the app can fetch the original 26.4 title panorama from Mojang's servers (it shows on the title screen once the original textures are in). Also has the 1.21 red shrub fix and simpler options.",
+  "version": "1.22",
+  "versionCode": 26,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.apk",
+  "size": 88649247,
+  "sha256": "f6a0af52ed0590d77637fd84c89948e0273e2dc78dcca578c1da5099e10393fd",
+  "notes": "앱 업데이트예요. 다음부터는 게임 업데이트를 바뀐 부분만 받아요. 멀티플레이 설정이 간단해졌고(LAN만/모든 네트워크, 서버 리소스 팩), 데이터팩과 26.4용 모드(.jar)를 불러오고 끄고 지울 수 있어요. 리소스 팩 화면에서 팩을 바로 지울 수 있고, 일본어·중국어·스페인어·프랑스어·독일어가 추가됐어요. 오래된 기기와 Android 15 화면도 고쳤어요.",
+  "notes_en": "App update. From now on, game updates download only what changed. Simpler multiplayer settings (LAN only or all networks, server resource pack), and you can import, turn off and delete data packs and 26.4 mods (.jar). Delete resource packs right from the packs screen. Adds Japanese, Chinese, Spanish, French and German. Fixes the screen on older devices and Android 15.",
   "game": {
-    "version": "1.21.1",
-    "native": 4,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.21.1/MinecraftMini-1.21.1-game.zip",
-    "size": 9264595,
-    "sha256": "d6a142f240061ef8a8afe936aaeca20cbc91d0a0aee2e651ed86e5020b80fcf8"
+    "version": "1.22",
+    "native": 5,
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22/MinecraftMini-1.22-game.zip",
+    "size": 9421369,
+    "sha256": "2bffa3454bc397e82ea252f90976691d404faf79f35912e1cf03bc5fdcd9a107",
+    "patches": {
+      "1.21.1": {
+        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22/MinecraftMini-1.21.1-to-1.22.patch",
+        "size": 781277,
+        "sha256": "62751ee7676e9f586cb59c985c8e57cb4c193d1e33cde47f467117804694c136",
+        "base": "16ebd22d8933d68b7965994fd0abb2e85f689ce6c61011622a247d1fa7ea967d",
+        "result": "4327bd466189cb468f1bc84a6d1958198cde13fe84b766d5cb9603b8d2627b2c"
+      }
+    }
   }
 }
