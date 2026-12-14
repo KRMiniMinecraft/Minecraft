@@ -1,11 +1,11 @@
 {
-  "version": "1.22",
-  "versionCode": 26,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.apk",
-  "size": 88649247,
-  "sha256": "f6a0af52ed0590d77637fd84c89948e0273e2dc78dcca578c1da5099e10393fd",
-  "notes": "앱 업데이트예요. 다음부터는 게임 업데이트를 바뀐 부분만 받아요. 멀티플레이 설정이 간단해졌고(LAN만/모든 네트워크, 서버 리소스 팩), 데이터팩과 26.4용 모드(.jar)를 불러오고 끄고 지울 수 있어요. 리소스 팩 화면에서 팩을 바로 지울 수 있고, 일본어·중국어·스페인어·프랑스어·독일어가 추가됐어요. 오래된 기기와 Android 15 화면도 고쳤어요.",
-  "notes_en": "App update. From now on, game updates download only what changed. Simpler multiplayer settings (LAN only or all networks, server resource pack), and you can import, turn off and delete data packs and 26.4 mods (.jar). Delete resource packs right from the packs screen. Adds Japanese, Chinese, Spanish, French and German. Fixes the screen on older devices and Android 15.",
+  "version": "1.22.1",
+  "versionCode": 27,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.1.apk",
+  "size": 88653343,
+  "sha256": "ce436eea712396ade4734fff1eb0567a72297c4e5592383d036ca637dbe5821e",
+  "notes": "앱 업데이트예요. 휴대폰의 비공개 DNS, 광고 차단 앱, VPN이 Mojang 주소를 막아도 앱이 직접 주소를 찾아 원작 텍스처와 소리를 받을 수 있어요. 1.22의 바뀐 부분만 받는 업데이트, 간단해진 멀티플레이 설정, 그룹 채팅, 마켓플레이스, 데이터팩·모드, 리소스 팩 삭제, 새 언어 5개도 들어 있어요.",
+  "notes_en": "App update. Even when your phone's private DNS, ad blocker or VPN blocks Mojang's addresses, the app now finds them itself, so the original textures and sounds download. Also has 1.22's smaller updates, simpler multiplayer settings, group chats, the marketplace, data packs and mods, resource pack deletion and five new languages.",
   "game": {
     "version": "1.22",
     "native": 5,
