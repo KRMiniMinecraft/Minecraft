@@ -1,24 +1,24 @@
 {
-  "version": "1.22.4",
-  "versionCode": 30,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.4.apk",
-  "size": 88677919,
-  "sha256": "90aacc2179bab678a7c20cde9d947dfbbade25807f83e7ba404fe59dd1424d8d",
-  "notes": "모드가 새로 만드는 블록과 아이템이 텍스처·이름과 함께 들어와요. 크리에이티브 메뉴와 /give로 받을 수 있고, 모드 레시피·전리품표·광석 생성도 적용돼요. 모드마다 부분별로 켜고 끌 수 있어요.",
-  "notes_en": "Mods' own blocks and items now come in with their textures and names, in the creative menu and /give. Mod recipes, loot tables and ore generation apply too, and each part can be switched per mod.",
+  "version": "1.22.5",
+  "versionCode": 31,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.5.apk",
+  "size": 88682015,
+  "sha256": "5a4918cde9d4d6f212cea26080687ecdd68d5045385738ffe673363278ed9094",
+  "notes": "원작 텍스처 JAR을 훨씬 빨리 불러오고, 타이틀 26.4 파노라마를 다시 받아요. 텍스처 다운로드와 앱 업데이트 오류를 줄였어요. 모드·데이터팩의 구조물(/place template), Java 에디션 맵(.zip), /schedule·함수 태그·매크로가 돼요.",
+  "notes_en": "The client JAR now imports much faster and the 26.4 title panorama is fetched again. Fewer texture download and app update errors. Structures (/place template), Java Edition maps (.zip), /schedule, function tags and macros now work from mods and data packs.",
   "game": {
-    "version": "1.22.4",
-    "native": 6,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.4/MinecraftMini-1.22.4-game.zip",
-    "size": 9438314,
-    "sha256": "c2d5e95113e5d33257f678c689e8b7faf1a048d61457d088f53914cf8d7fb798",
+    "version": "1.22.5",
+    "native": 7,
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.5/MinecraftMini-1.22.5-game.zip",
+    "size": 9449745,
+    "sha256": "87a3da86b1d257612b914b273011ba684a7a276ae044ed9c8dc45250dafe0d36",
     "patches": {
-      "1.22.3": {
-        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.4/MinecraftMini-1.22.3-to-1.22.4.patch",
-        "size": 296727,
-        "sha256": "d7657cceaadaa524f204559b0f094b459838d56034fb2c8bb47c204e6337fb87",
-        "base": "7d17a7c501c012b59b8d7354657cfcfa499d309ac42eedd2cf77ca080c304b78",
-        "result": "492a0070d855eacc5d766a75e07baf31e5344d803f7061d49b6d9087de785778"
+      "1.22.4": {
+        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.5/MinecraftMini-1.22.4-to-1.22.5.patch",
+        "size": 339817,
+        "sha256": "6170ce98dfb10424f104f375129b567534f14921d587fac01753aeb8d8513bd4",
+        "base": "492a0070d855eacc5d766a75e07baf31e5344d803f7061d49b6d9087de785778",
+        "result": "1332f4b5ef88dd6ff72df13c03b32f43d8db37d071b21b3c0668dcb4931022c3"
       }
     }
   }
