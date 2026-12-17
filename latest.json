@@ -1,24 +1,24 @@
 {
-  "version": "1.22.5",
-  "versionCode": 31,
-  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.5.apk",
-  "size": 88682015,
-  "sha256": "5a4918cde9d4d6f212cea26080687ecdd68d5045385738ffe673363278ed9094",
-  "notes": "원작 텍스처 JAR을 훨씬 빨리 불러오고, 타이틀 26.4 파노라마를 다시 받아요. 텍스처 다운로드와 앱 업데이트 오류를 줄였어요. 모드·데이터팩의 구조물(/place template), Java 에디션 맵(.zip), /schedule·함수 태그·매크로가 돼요.",
-  "notes_en": "The client JAR now imports much faster and the 26.4 title panorama is fetched again. Fewer texture download and app update errors. Structures (/place template), Java Edition maps (.zip), /schedule, function tags and macros now work from mods and data packs.",
+  "version": "1.22.6",
+  "versionCode": 32,
+  "apk": "https://krminiminecraft.github.io/Minecraft/MinecraftMini-1.22.6.apk",
+  "size": 88702495,
+  "sha256": "3e3582ca90fa34e50ba6ee36a60679468743bd965815b7d8a5b86341e3ad8cb7",
+  "notes": "데이터팩 함수가 채팅을 가득 채우던 문제와 점수가 빈칸으로 보이던 문제를 고쳤어요. 모드 JAR의 커스텀 몹(모델·텍스처·생성 알·전리품·자연 스폰)과 데이터팩 대화창이 돼요. 세계 만들기·로딩 화면이 최신 모양이고, 물 색이 바이옴마다 달라요.",
+  "notes_en": "Data pack functions no longer flood the chat, and scores show their values. Custom mobs from mod JARs (models, textures, spawn eggs, loot, natural spawns) and data pack dialogs now work. The create-world and loading screens match the latest version, and water color changes by biome.",
   "game": {
-    "version": "1.22.5",
+    "version": "1.22.6",
     "native": 7,
-    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.5/MinecraftMini-1.22.5-game.zip",
-    "size": 9449745,
-    "sha256": "87a3da86b1d257612b914b273011ba684a7a276ae044ed9c8dc45250dafe0d36",
+    "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.6/MinecraftMini-1.22.6-game.zip",
+    "size": 9461937,
+    "sha256": "a745a74ab50860df56838aa595032edc7b0c26e484e0914835f5e13e49661dae",
     "patches": {
-      "1.22.4": {
-        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.5/MinecraftMini-1.22.4-to-1.22.5.patch",
-        "size": 339817,
-        "sha256": "6170ce98dfb10424f104f375129b567534f14921d587fac01753aeb8d8513bd4",
-        "base": "492a0070d855eacc5d766a75e07baf31e5344d803f7061d49b6d9087de785778",
-        "result": "1332f4b5ef88dd6ff72df13c03b32f43d8db37d071b21b3c0668dcb4931022c3"
+      "1.22.5": {
+        "url": "https://github.com/KRMiniMinecraft/Minecraft/releases/download/v1.22.6/MinecraftMini-1.22.5-to-1.22.6.patch",
+        "size": 333763,
+        "sha256": "82664a26aa6206f453ad62dadc8e0258539ce26f92d7b39d4dfa47c17f7ddacf",
+        "base": "1332f4b5ef88dd6ff72df13c03b32f43d8db37d071b21b3c0668dcb4931022c3",
+        "result": "d19ff869271cae74470c3becdf67f30494974f93e28980bdddf2be765922d2b0"
       }
     }
   }
